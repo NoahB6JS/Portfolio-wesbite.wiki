@@ -30,6 +30,19 @@ By having some key noted about me in tabs like on the Mac OS it would give off t
 <img width="720" height="405" alt="Screenshot 2025-12-29 at 17 06 34" src="https://github.com/user-attachments/assets/f839b90f-2e7b-4b7d-baa0-c642701d96da" />
 
 
+## GUI attempt 3:
+
+**Date: 29/12/25**
+
+- Update includes tabs only opening when the buttons in the header are pressed with the tab about me always open.
+- Added info to the tabs.
+
+<img width="720" height="405" alt="Screenshot 2025-12-29 at 17 06 34" src="https://github.com/user-attachments/assets/1bd13595-26a7-4485-987b-9d05528ad306" />
+
+
+
+
+
 
 
 
