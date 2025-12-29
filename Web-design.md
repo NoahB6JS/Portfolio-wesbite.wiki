@@ -37,9 +37,7 @@ By having some key noted about me in tabs like on the Mac OS it would give off t
 - Update includes tabs only opening when the buttons in the header are pressed with the tab about me always open.
 - Added info to the tabs.
 
-<img width="720" height="405" alt="Screenshot 2025-12-29 at 17 06 34" src="https://github.com/user-attachments/assets/1bd13595-26a7-4485-987b-9d05528ad306" />
-
-
+<img width="722" height="406" alt="Screenshot 2025-12-29 at 19 17 25" src="https://github.com/user-attachments/assets/ec223d12-5ab8-4d21-bd03-9de1b161accd" />
 
 
 
